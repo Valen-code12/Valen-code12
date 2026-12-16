@@ -1,10 +1,7 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="perfil-oscuro.svg">
-  <source media="(prefers-color-scheme: light)" srcset="perfil-claro.svg">
-  <img alt="Perfil de Valentina" src="perfil-oscuro.svg">
-</picture>
+![Perfil de Valentina](perfil-oscuro.svg#gh-dark-mode-only)
+![Perfil de Valentina](perfil-claro.svg#gh-light-mode-only)
 
 # Hola, soy Valentina Lujan Aleman 
 Analista de sistemas
